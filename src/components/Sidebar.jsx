@@ -74,7 +74,7 @@ const Sidebar = ({ currentView, setView }) => {
                         <img src="/icon.png" alt="Logo" className="w-10 h-10 relative z-10 rounded-xl shadow-[0_0_20px_rgba(99,102,241,0.5)]" />
                     </div>
                     <span className="font-bold text-2xl tracking-tighter text-white">
-                        Fortress<span className="text-indigo-400">Key</span>
+                        Password <span className="text-indigo-400">manager</span>
                     </span>
                 </div>
             </div>

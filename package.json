@@ -42,7 +42,7 @@
   },
   "build": {
     "appId": "com.passwordmanager.app",
-    "productName": "Password Manager",
+    "productName": "Password manager",
     "directories": {
       "output": "dist-electron"
     },
